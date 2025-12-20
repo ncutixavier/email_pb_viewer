@@ -92,7 +92,7 @@ The app automatically adapts to light/dark mode based on system settings (or man
 
 ### Screenshots
 
-<img width="300" height="3120" alt="Screenshot_1766242430" src="https://github.com/user-attachments/assets/1727932a-3265-4223-8165-8a73a6585ac1" />
-    <img width="300" height="3120" alt="Screenshot_1766242434" src="https://github.com/user-attachments/assets/0b887ceb-88e7-4bb2-814e-6f372b3c4412" />
-    <img width="300" height="3120" alt="Screenshot_1766242464" src="https://github.com/user-attachments/assets/18fef5e8-5db6-43e4-aab7-4c881021b693" />
-
+<img width="200" height="3120" alt="Screenshot_1766242832" src="https://github.com/user-attachments/assets/a0065515-9e0b-4227-a370-358b210e4088" />
+<img width="200" height="3120" alt="Screenshot_1766242430" src="https://github.com/user-attachments/assets/1727932a-3265-4223-8165-8a73a6585ac1" />
+<img width="200" height="3120" alt="Screenshot_1766242434" src="https://github.com/user-attachments/assets/0b887ceb-88e7-4bb2-814e-6f372b3c4412" />
+<img width="200" height="3120" alt="Screenshot_1766242464" src="https://github.com/user-attachments/assets/18fef5e8-5db6-43e4-aab7-4c881021b693" />
