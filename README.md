@@ -90,3 +90,9 @@ App flow:
 
 The app automatically adapts to light/dark mode based on system settings (or manual toggle if enabled).
 
+### Screenshots
+
+<img width="300" height="3120" alt="Screenshot_1766242430" src="https://github.com/user-attachments/assets/1727932a-3265-4223-8165-8a73a6585ac1" />
+    <img width="300" height="3120" alt="Screenshot_1766242434" src="https://github.com/user-attachments/assets/0b887ceb-88e7-4bb2-814e-6f372b3c4412" />
+    <img width="300" height="3120" alt="Screenshot_1766242464" src="https://github.com/user-attachments/assets/18fef5e8-5db6-43e4-aab7-4c881021b693" />
+
