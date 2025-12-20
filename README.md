@@ -52,6 +52,8 @@ lib/
 - Code Editor such Android Studio, VSCode
 - Protocol Buffers compiler (`protoc`) and Dart plugin (`protoc-gen-dart`).
 
+## How to run the App
+
 ### Step 1: Install Protocol Buffers and Dart Plugin (Optional)
 - To install `protoc`:
     - On macOS run `brew install protobuf`,
