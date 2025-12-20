@@ -51,7 +51,7 @@ lib/
 - Java 11 (for Android builds)
 - Protocol Buffers compiler (`protoc`) and Dart plugin (`protoc-gen-dart`).
 
-### Step 1: Install Protocol Buffers and Dart Plugin
+### Step 1: Install Protocol Buffers and Dart Plugin (Optional)
 - To install `protoc`:
     - On macOS run `brew install protobuf`,
     - On windows, Download from official protobuf GitHub, and Add to PATH
@@ -79,6 +79,10 @@ This file follows the defined `.proto` schema and is used by the app at runtime.
 ```
 flutter pub get
 flutter run
+```
+### Optional: Run test
+```
+flutter test --reporter expanded
 ```
 
 App flow:
