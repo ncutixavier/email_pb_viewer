@@ -49,6 +49,7 @@ lib/
 - Flutter SDK (tested with Flutter 3.22)
 - Dart SDK (comes with Flutter)
 - Java 11 (for Android builds)
+- Code Editor such Android Studio, VSCode
 - Protocol Buffers compiler (`protoc`) and Dart plugin (`protoc-gen-dart`).
 
 ### Step 1: Install Protocol Buffers and Dart Plugin (Optional)
@@ -80,6 +81,7 @@ This file follows the defined `.proto` schema and is used by the app at runtime.
 flutter pub get
 flutter run
 ```
+You can choose android or ios simulator
 ### Optional: Run test
 ```
 flutter test --reporter expanded
